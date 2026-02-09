@@ -1,0 +1,14 @@
+C:\Users\365150624\Documents\aula dia09.02 revisao\bin\Debug\net8.0\aula dia09.02 revisao.exe
+C:\Users\365150624\Documents\aula dia09.02 revisao\bin\Debug\net8.0\aula dia09.02 revisao.deps.json
+C:\Users\365150624\Documents\aula dia09.02 revisao\bin\Debug\net8.0\aula dia09.02 revisao.runtimeconfig.json
+C:\Users\365150624\Documents\aula dia09.02 revisao\bin\Debug\net8.0\aula dia09.02 revisao.dll
+C:\Users\365150624\Documents\aula dia09.02 revisao\bin\Debug\net8.0\aula dia09.02 revisao.pdb
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.AssemblyInfoInputs.cache
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.AssemblyInfo.cs
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.csproj.CoreCompileInputs.cache
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.dll
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\refint\aula dia09.02 revisao.dll
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.pdb
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\aula dia09.02 revisao.genruntimeconfig.cache
+C:\Users\365150624\Documents\aula dia09.02 revisao\obj\Debug\net8.0\ref\aula dia09.02 revisao.dll
